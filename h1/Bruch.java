@@ -14,6 +14,9 @@ public class Bruch
 	 
 	 private int ggT(int x, int y) 
 	{
+		 x = Math.abs(x);
+		 y = Math.abs(y);
+		 
 		 while (y != 0) 
 		 {
 			 int rest = x % y;
